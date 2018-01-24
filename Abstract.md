@@ -1,0 +1,1 @@
+The objective of this report is to compare different types of recurrent neural network optimizers. 
